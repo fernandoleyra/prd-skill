@@ -1,4 +1,4 @@
-# prd-skill
+# prd-command
 
 A [Claude Code](https://claude.com/claude-code) slash command that generates a **product-level PRD** — the umbrella brief for a full product or multi-feature build, written for clients, cross-functional humans, and external AI prototyping tools (v0, Lovable, bolt.new).
 
