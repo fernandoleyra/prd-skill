@@ -23,13 +23,13 @@ A consistently structured `PRD.md` covering:
                                         brainstorming → /acceptance → plans → TDD → verification
 ```
 
-It consumes an existing `/discovery` output (JTBD, target outcome) rather than re-interviewing, and pairs with [acceptance-skill](https://github.com/fernandoleyra/aceptance-skill) for per-feature testable contracts.
+It consumes an existing `/discovery` output (JTBD, target outcome) rather than re-interviewing, and pairs with [discovery-skill](https://github.com/fernandoleyra/discovery-skill) for evidence-based discovery and [acceptance-skill](https://github.com/fernandoleyra/acceptance-skill) for per-feature testable contracts.
 
 ## Install
 
 ```bash
 mkdir -p ~/.claude/commands
-curl -fsSL https://raw.githubusercontent.com/fernandoleyra/prd-skill/main/prd.md \
+curl -fsSL https://raw.githubusercontent.com/fernandoleyra/prd-command/main/prd.md \
   -o ~/.claude/commands/prd.md
 ```
 
